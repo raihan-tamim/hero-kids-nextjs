@@ -10,7 +10,7 @@ const SocialLogin = () => {
         const result = await signIn("google", {
             // redirect: false, 
             callbackUrl: params.get("callbackUrl") || "/"})
-        console.log(result)
+        
         if (result.ok) {
             Swal.fire("success", "success", "success")
         } else {

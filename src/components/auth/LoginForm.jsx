@@ -22,7 +22,7 @@ const LoginForm = () => {
       redirect: false,
       // callbackUrl: params.get("callbackUrl") || "/"
     })
-    console.log(result)
+    
     if (!result.ok) {
       Swal.fire("error", "Email and password mismatched. Try Google login or register", "error")
     } else {

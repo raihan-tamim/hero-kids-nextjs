@@ -25,7 +25,7 @@ ${order.items
 
 </table>
 
-<h3>Total: $${order.totalPrice}</h3>
+<h3>Total: ৳${order.totalPrice}</h3>
 
 <p>Delivery Address:</p>
 

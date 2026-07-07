@@ -2,7 +2,7 @@
 import { getSingleProduct } from "@/action/server/product";
 import CartBtn from "@/components/buttons/CartBtn";
 import Image from "next/image";
-import { FaStar, FaShoppingCart, FaCheckCircle } from "react-icons/fa";
+import { FaStar, FaCheckCircle } from "react-icons/fa";
 
 
 

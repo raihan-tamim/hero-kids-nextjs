@@ -4,7 +4,6 @@ import { decreaseItemDB, deleteCartItem, increaseItemDB } from "@/action/server/
 import Image from "next/image";
 import { FaMinus, FaPlus, FaTrash } from "react-icons/fa";
 import Swal from "sweetalert2";
-import loading from './../../app/loading';
 import { useState } from "react";
 
 const CartItem = ({ item, removeItems, updateQuantity }) => {

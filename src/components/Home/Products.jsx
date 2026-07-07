@@ -4,7 +4,7 @@ import { getProducts } from '@/action/server/product';
 
 const Products = async() => {
     const products = (await getProducts()) || []
-    console.log(products)
+    
     return (
         <div>
             <h1 className="text-5xl text-center font-bold my-12">Our Products</h1>

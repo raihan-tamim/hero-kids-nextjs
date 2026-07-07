@@ -55,7 +55,7 @@ const ClientCart = ({ formattedItems = [] }) => {
                                     </div>
 
                                     <p className="font-semibold">
-                                        ${(item.price * item.quantity).toFixed(2)}
+                                        ৳{(item.price * item.quantity).toFixed(2)}
                                     </p>
                                 </div>
                             ))}
@@ -69,13 +69,13 @@ const ClientCart = ({ formattedItems = [] }) => {
 
                             <div className="flex justify-between">
                                 <span>Subtotal</span>
-                                <span>${totalPrice.toFixed(2)}</span>
+                                <span>৳{totalPrice.toFixed(2)}</span>
                             </div>
 
                             <div className="flex justify-between text-lg font-bold border-t pt-3">
                                 <span>Total</span>
                                 <span className="text-primary">
-                                    ${totalPrice.toFixed(2)}
+                                    ৳{totalPrice.toFixed(2)}
                                 </span>
                             </div>
                         </div>

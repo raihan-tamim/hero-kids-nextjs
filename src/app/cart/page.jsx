@@ -1,5 +1,5 @@
 import { getCart } from '@/action/server/cart';
-import CartItem from '@/components/cards/CartItem';
+
 import ClientCart from '@/components/cards/ClientCart';
 import React from 'react';
 

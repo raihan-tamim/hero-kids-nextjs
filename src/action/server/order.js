@@ -18,9 +18,9 @@ export const createOrder = async (payload) => {
     if (!cart.length) return { success: false }
 
     const totalPrice = cart.reduce(
-    (sum, item) => sum + item.price * item.quantity,
-    0
-);
+        (sum, item) => sum + item.price * item.quantity,
+        0
+    );
 
     const orderInfo = {
         createdAt: new Date().toISOString(),

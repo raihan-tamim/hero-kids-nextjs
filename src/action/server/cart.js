@@ -1,10 +1,8 @@
 "use server"
-
 import { authOptions } from "@/lib/authOptions";
 import { collections, dbConnect } from "@/lib/dbConnect"
 import { ObjectId } from "mongodb";
 import { getServerSession } from "next-auth";
-import { revalidatePath } from "next/cache";
 import { cache } from "react";
 
 
@@ -41,7 +39,6 @@ export const handleCart = async (productId) => {
         const result = await cartCollection.insertOne(newData)
         return { success: result.acknowledged };
     }
-
 }   
 
 export const getCart = cache(async()=>{
@@ -61,7 +58,6 @@ export const deleteCartItem = async(id)=>{
 
     const query = {_id: new ObjectId(id), email: user?.email}
     const result = await cartCollection.deleteOne(query);
-
     // if(Boolean(result.deletedCount)){
     //     revalidatePath("/cart")
     // }

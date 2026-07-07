@@ -169,12 +169,12 @@ const Checkout = ({ formattedItems = [] }) => {
                                     </p>
 
                                     <p className="text-sm text-gray-500">
-                                        ${item.price} each
+                                        ৳{item.price} each
                                     </p>
                                 </div>
 
                                 <p className="font-semibold">
-                                    $
+                                    ৳
                                     {(item.price * item.quantity).toFixed(2)}
                                 </p>
                             </div>
@@ -190,7 +190,7 @@ const Checkout = ({ formattedItems = [] }) => {
                         <div className="flex justify-between text-lg font-bold">
                             <span>Total Price</span>
                             <span className="text-primary">
-                                ${totalPrice.toFixed(2)}
+                                ৳{totalPrice.toFixed(2)}
                             </span>
                         </div>
                     </div>
